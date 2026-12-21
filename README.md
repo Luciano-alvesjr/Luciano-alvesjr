@@ -60,6 +60,12 @@ luciano@dev:~$ _
 
 <p align="center"><sub>Aplicação web integrada a uma API REST (Spring Boot + PostgreSQL) para pedidos online.</sub></p>
 
+<p align="center">
+  <a href="https://github.com/Luciano-alvesjr/Luciano-alvesjr/tree/main/projetos/fitlog-ai"><strong>FitLog AI</strong></a> · Em planejamento<br/>
+  <sub>Registro de refeições, treinos e peso por voz no WhatsApp, com painéis de macros e evolução mensal.</sub><br/>
+  <sub>Arquitetura proposta · Java 21 · Spring Boot · PostgreSQL · WhatsApp Cloud API</sub>
+</p>
+
 ---
 
 ### `~/contribuicoes-3d`
