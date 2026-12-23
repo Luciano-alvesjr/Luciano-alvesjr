@@ -17,6 +17,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Render compact activity dashboard
+        continue-on-error: true
+        run: python3 scripts/render_profile_dashboard.py
       - name: Commit & Push
         run: |
           git config user.name github-actions

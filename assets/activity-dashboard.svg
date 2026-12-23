@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="322" viewBox="0 0 920 322" role="img" aria-labelledby="title desc">
+<title id="title">Atividade no GitHub</title>
+<desc id="desc">24 contribuições; período 2025-12-21  –  2026-12-23. Distribuição por tipo e linguagem nos commits.</desc>
+<rect x="0.5" y="0.5" width="919" height="321" rx="15" fill="#0B1220" stroke="#2C3B50"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="35" font-size="23" fill="#F0F6FC" font-weight="700" text-anchor="start">Atividade no GitHub</text>
+<text x="892" y="35" font-size="13" fill="#A7B6C9" font-weight="400" text-anchor="end">2025-12-21  –  2026-12-23</text>
+<text x="28" y="55" font-size="13" fill="#8498AE" font-weight="400" text-anchor="start">Contribuições registradas no período</text>
+<rect x="24" y="72" width="218" height="224" rx="12" fill="#111C2C" stroke="#2C3B50"/>
+<rect x="254" y="72" width="378" height="224" rx="12" fill="#111C2C" stroke="#2C3B50"/>
+<rect x="644" y="72" width="252" height="224" rx="12" fill="#111C2C" stroke="#2C3B50"/>
+<text x="42" y="103" font-size="12" fill="#66D8C0" font-weight="700" text-anchor="start">TOTAL</text>
+<text x="42" y="175" font-size="60" fill="#F0F6FC" font-weight="700" text-anchor="start">24</text>
+<text x="42" y="203" font-size="17" fill="#AAB9CD" font-weight="400" text-anchor="start">contribuições</text>
+<text x="42" y="267" font-size="13" fill="#8498AE" font-weight="400" text-anchor="start">Histórico do GitHub</text>
+<text x="270" y="103" font-size="17" fill="#F0F6FC" font-weight="700" text-anchor="start">Por tipo</text>
+<text x="660" y="103" font-size="15" fill="#F0F6FC" font-weight="700" text-anchor="start">Linguagens nos commits</text>
+<text x="270" y="135" font-size="13" fill="#B3C1D1" font-weight="400" text-anchor="start">Commits</text>
+<rect x="373" y="124" width="205" height="12" rx="5" fill="#233247"/>
+<rect x="373" y="124" width="205.0" height="12" rx="5" fill="#58A6FF"/>
+<text x="616" y="135" font-size="14" fill="#F0F6FC" font-weight="700" text-anchor="end">19</text>
+<text x="270" y="169" font-size="13" fill="#B3C1D1" font-weight="400" text-anchor="start">Pull requests</text>
+<rect x="373" y="158" width="205" height="12" rx="5" fill="#233247"/>
+<rect x="373" y="158" width="10.8" height="12" rx="5" fill="#66D8C0"/>
+<text x="616" y="169" font-size="14" fill="#F0F6FC" font-weight="700" text-anchor="end">1</text>
+<text x="270" y="203" font-size="13" fill="#B3C1D1" font-weight="400" text-anchor="start">Repositórios</text>
+<rect x="373" y="192" width="205" height="12" rx="5" fill="#233247"/>
+<rect x="373" y="192" width="43.2" height="12" rx="5" fill="#A4B6FF"/>
+<text x="616" y="203" font-size="14" fill="#F0F6FC" font-weight="700" text-anchor="end">4</text>
+<text x="270" y="237" font-size="13" fill="#B3C1D1" font-weight="400" text-anchor="start">Issues</text>
+<rect x="373" y="226" width="205" height="12" rx="5" fill="#233247"/>
+<rect x="373" y="226" width="0.0" height="12" rx="5" fill="#D7A96F"/>
+<text x="616" y="237" font-size="14" fill="#F0F6FC" font-weight="700" text-anchor="end">0</text>
+<text x="270" y="271" font-size="13" fill="#B3C1D1" font-weight="400" text-anchor="start">Reviews</text>
+<rect x="373" y="260" width="205" height="12" rx="5" fill="#233247"/>
+<rect x="373" y="260" width="0.0" height="12" rx="5" fill="#90A4BA"/>
+<text x="616" y="271" font-size="14" fill="#F0F6FC" font-weight="700" text-anchor="end">0</text>
+<rect x="660" y="120" width="162.1" height="11" rx="2" fill="#58A6FF"/>
+<rect x="822.1" y="120" width="57.9" height="11" rx="2" fill="#66D8C0"/>
+<rect x="660" y="153" width="9" height="9" rx="2" fill="#58A6FF"/>
+<text x="677" y="162" font-size="13" fill="#B3C1D1" font-weight="400" text-anchor="start">Java</text>
+<text x="880" y="162" font-size="14" fill="#F0F6FC" font-weight="700" text-anchor="end">14</text>
+<rect x="660" y="182" width="9" height="9" rx="2" fill="#66D8C0"/>
+<text x="677" y="191" font-size="13" fill="#B3C1D1" font-weight="400" text-anchor="start">Outras</text>
+<text x="880" y="191" font-size="14" fill="#F0F6FC" font-weight="700" text-anchor="end">5</text>
+<text x="660" y="267" font-size="12" fill="#8498AE" font-weight="400" text-anchor="start">Contagem de commits</text>
+</g>
+</svg>

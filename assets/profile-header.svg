@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="174" viewBox="0 0 920 174" role="img" aria-labelledby="title desc">
+  <title id="title">Luciano Alves Jr.</title>
+  <desc id="desc">Engenharia de Software — Desenvolvimento e infraestrutura de TI</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111E30"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#62D6C0"/>
+      <stop offset="1" stop-color="#58A6FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="919" height="173" rx="15" fill="url(#surface)" stroke="#2C3B50"/>
+  <rect x="30" y="34" width="4" height="107" rx="2" fill="url(#line)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="51" y="64" font-size="15" font-weight="700" letter-spacing="1.8" fill="#66D8C0">ENGENHARIA DE SOFTWARE</text>
+    <text x="49" y="106" font-size="42" font-weight="700" fill="#F0F6FC">Luciano Alves Jr.</text>
+    <text x="51" y="137" font-size="18" fill="#AAB9CD">Desenvolvimento e infraestrutura de TI</text>
+  </g>
+  <g fill="none" stroke="#293B54" stroke-width="1.2">
+    <path d="M682 33H880M682 69H880M682 105H880M682 141H880M702 20V154M754 20V154M806 20V154M858 20V154"/>
+  </g>
+  <g fill="#0C1727" stroke-width="1.7">
+    <rect x="699" y="65" width="46" height="43" rx="7" stroke="#58A6FF"/>
+    <rect x="801" y="40" width="55" height="29" rx="6" stroke="#64D9C0"/>
+    <rect x="801" y="103" width="55" height="29" rx="6" stroke="#64D9C0"/>
+    <path d="M745 86.5h29V54.5h27m-27 32v31h27" stroke="#5D90BC"/>
+    <circle cx="774" cy="86.5" r="4" fill="#70DCC7" stroke="none"/>
+    <path d="m716 78-7 8 7 8m12-16 7 8-7 8m85-39h11m-11 63h11" stroke="#A7D8FF" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="843" cy="54.5" r="2.3" fill="#64D9C0" stroke="none"/><circle cx="843" cy="117.5" r="2.3" fill="#64D9C0" stroke="none"/>
+  </g>
+</svg>
